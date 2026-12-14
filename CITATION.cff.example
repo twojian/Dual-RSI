@@ -1,0 +1,11 @@
+# TEMPLATE ONLY: confirm metadata and rename to CITATION.cff after review.
+cff-version: 1.2.0
+message: "If you use this release, please cite its confirmed author(s) and version."
+title: "Dual-RSI: An Evidence-Driven Dual-Researcher Scientific Framework"
+type: software
+authors:
+  - family-names: "CONFIRM_FAMILY_NAME"
+    given-names: "CONFIRM_GIVEN_NAME"
+# repository-code: "CONFIRM_PUBLIC_REPOSITORY_URL"
+# date-released: "CONFIRM_RELEASE_DATE"
+# doi: "ONLY_IF_ACTUALLY_ASSIGNED"

@@ -1,0 +1,3 @@
+# Preserve exact release and fixture bytes regardless of core.autocrlf.
+# Hash manifests intentionally describe bytes, not normalized text.
+* -text

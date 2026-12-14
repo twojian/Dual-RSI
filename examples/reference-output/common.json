@@ -1,0 +1,13 @@
+{
+  "budget": "one deterministic rule application per row; no training",
+  "fixture": "synthetic-not-blind",
+  "groups": [
+    "dev-1",
+    "dev-2",
+    "stress"
+  ],
+  "label_rule_known_in_toy": "int(x1 != x2)",
+  "primary_metric": "group_equal_accuracy",
+  "question": "Does a source shortcut survive reversal?",
+  "status": "illustration_only"
+}

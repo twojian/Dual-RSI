@@ -1,0 +1,12 @@
+{
+  "conclusion": "Reject shortcut generalization; parity matches the simple baseline. No novel algorithm established.",
+  "critic": "Popper (scripted illustration)",
+  "designs": [
+    "Euler",
+    "Gauss"
+  ],
+  "executor": "deterministic_python_fixture",
+  "metrics_sha256": "44b27342abefafc3258145697e438176ec3ec11608457cf45470d27981bbd866",
+  "predictions_sha256": "2b8443d77c4f762891eb825a751fc17f2c4857eb5d92b8f103980d1cdea7a3c9",
+  "status": "synthetic_refutation"
+}

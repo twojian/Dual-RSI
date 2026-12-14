@@ -1,0 +1,12 @@
+{
+  "files": {
+    "common.json": "c75cb3d2d532e5f901b09806cffd859d01186f50e4e94360bdce2c546cb94545",
+    "decision.json": "c88af23839d86c8867cad69a7e8281bfc68e3124c3fbe410b58a126aae56a32d",
+    "freeze.json": "e1605f234da75f47090401ab9beafb3d933eb43a0d93ebfc27939de05c265288",
+    "metrics.json": "44b27342abefafc3258145697e438176ec3ec11608457cf45470d27981bbd866",
+    "predictions.csv": "2b8443d77c4f762891eb825a751fc17f2c4857eb5d92b8f103980d1cdea7a3c9",
+    "proposal-Euler.json": "5b53abc9d5477ab6be5e8ba4b42e0b981ade32dc0e84668b5ee3363765336aec",
+    "proposal-Gauss.json": "3781ac2e795261a5312041b922790a0e46d297128afbb16f5164b63b00536e9b"
+  },
+  "kind": "synthetic_demo"
+}

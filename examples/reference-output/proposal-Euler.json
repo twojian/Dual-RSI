@@ -1,0 +1,9 @@
+{
+  "baseline": "truth-table parity",
+  "common_sha256": "c75cb3d2d532e5f901b09806cffd859d01186f50e4e94360bdce2c546cb94545",
+  "exposure": "scripted_nonblind",
+  "prediction": "Fails in stress if source association reverses",
+  "role": "Euler",
+  "rule": "shortcut",
+  "stop": "withdraw mechanism if a simpler rule is equally accurate"
+}

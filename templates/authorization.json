@@ -1,0 +1,14 @@
+{
+  "status": "draft_not_authorized",
+  "research_objective": "",
+  "approved_by": null,
+  "valid_from": null,
+  "valid_until": null,
+  "permitted_actors_and_actions": [],
+  "allowed_evidence_and_purpose": [],
+  "resource_limits": {"cpu_seconds": 0, "gpu_seconds": 0, "new_spend": 0},
+  "allowed_write_locations": [],
+  "allowed_recipients": [],
+  "excluded_evidence": ["sealed evaluation", "private unfrozen competing drafts", "unapproved data"],
+  "stop_conditions": ["authorization expires or is revoked", "budget exhausted", "unresolved eligibility or security conflict"]
+}

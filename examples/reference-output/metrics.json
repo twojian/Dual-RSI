@@ -1,0 +1,56 @@
+{
+  "baseline": {
+    "group_equal_accuracy": 1.0,
+    "per_group_correct_total": {
+      "dev-1": [
+        8,
+        8
+      ],
+      "dev-2": [
+        8,
+        8
+      ],
+      "stress": [
+        8,
+        8
+      ]
+    },
+    "pooled_accuracy": 1.0
+  },
+  "euler": {
+    "group_equal_accuracy": 0.6666666666666666,
+    "per_group_correct_total": {
+      "dev-1": [
+        8,
+        8
+      ],
+      "dev-2": [
+        8,
+        8
+      ],
+      "stress": [
+        0,
+        8
+      ]
+    },
+    "pooled_accuracy": 0.6666666666666666
+  },
+  "gauss": {
+    "group_equal_accuracy": 1.0,
+    "per_group_correct_total": {
+      "dev-1": [
+        8,
+        8
+      ],
+      "dev-2": [
+        8,
+        8
+      ],
+      "stress": [
+        8,
+        8
+      ]
+    },
+    "pooled_accuracy": 1.0
+  }
+}

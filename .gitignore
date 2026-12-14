@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.venv/
+demo-output/
+private/
+private-*/
+*.pem
+*.key
+*.ckpt
+*.safetensors
+*.pt
+
+# Local delivery archives and private staging metadata
+*.zip
+/GITHUB-METADATA.md

@@ -1,0 +1,20 @@
+test_changed_common_metric (test_demo.TestSyntheticFixture.test_changed_common_metric) ... ok
+test_changed_proposal (test_demo.TestSyntheticFixture.test_changed_proposal) ... ok
+test_duplicate_csv_header (test_demo.TestSyntheticFixture.test_duplicate_csv_header) ... ok
+test_duplicate_json_key_even_if_rehashed (test_demo.TestSyntheticFixture.test_duplicate_json_key_even_if_rehashed) ... ok
+test_duplicate_support_even_with_unique_ids (test_demo.TestSyntheticFixture.test_duplicate_support_even_with_unique_ids) ... ok
+test_false_verdict_even_if_rehashed (test_demo.TestSyntheticFixture.test_false_verdict_even_if_rehashed) ... ok
+test_metric_even_if_rehashed (test_demo.TestSyntheticFixture.test_metric_even_if_rehashed) ... ok
+test_missing_receipt (test_demo.TestSyntheticFixture.test_missing_receipt) ... ok
+test_nonfinite_json (test_demo.TestSyntheticFixture.test_nonfinite_json) ... ok
+test_read_not_consumed (test_demo.TestSyntheticFixture.test_read_not_consumed) ... ok
+test_reference_bytes (test_demo.TestSyntheticFixture.test_reference_bytes) ... ok
+test_refuse_overwrite (test_demo.TestSyntheticFixture.test_refuse_overwrite) ... ok
+test_reject_manifest_scope (test_demo.TestSyntheticFixture.test_reject_manifest_scope) ... ok
+test_scores_and_manifest (test_demo.TestSyntheticFixture.test_scores_and_manifest) ... ok
+test_tampered_prediction (test_demo.TestSyntheticFixture.test_tampered_prediction) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.041s
+
+OK
