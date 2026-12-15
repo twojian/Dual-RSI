@@ -6,7 +6,7 @@ Dual-RSI 是一套利用已有个人智能代理（Personal Agent）、定时任
 
 [English](README.md) · [中文协议](docs/PROTOCOL.zh-CN.md) · [Personal Agent 接入](docs/PERSONAL-AGENTS.zh-CN.md) · [定时任务](docs/SCHEDULING.zh-CN.md) · [离线示例](#快速开始)
 
-<img src="assets/research-clock-zh-CN.png" width="640" alt="科研恢复时钟：欧拉 00、波普尔 15、高斯 30、香农 45、可选哥德尔 55">
+<img src="assets/research-clock-zh-CN.png" width="760" alt="科研恢复时钟：欧拉 00、波普尔 15、高斯 30、香农 45、可选哥德尔 55">
 
 _五角色扩展部署示例：四项核心职责加可选 Gödel。触发频率按宿主和预算调整，不代表实际科研轮次、任务依赖或互斥锁。_
 

@@ -6,7 +6,7 @@ A protocol for continuous, evidence-driven scientific research using the persona
 
 [简体中文](README.zh-CN.md) · [Protocol](docs/PROTOCOL.md) · [Personal Agent setup](docs/PERSONAL-AGENTS.md) · [Scheduling](docs/SCHEDULING.md) · [Offline example](#quick-start)
 
-![Research recovery clock: Euler :00, Popper :15, Gauss :30, Shannon :45, optional Gödel :55](assets/research-clock-en.png)
+<img src="assets/research-clock-en.png" width="760" alt="Research recovery clock: Euler :00, Popper :15, Gauss :30, Shannon :45, optional Gödel :55">
 
 _Five-role deployment example: four core responsibilities plus optional Gödel. Adjust the frequency to your host and budget. A timestamp is not a research round, a dependency, or a lock._
 
