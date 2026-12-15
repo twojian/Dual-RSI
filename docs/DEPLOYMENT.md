@@ -6,6 +6,10 @@ Use a host repository or project with an authoritative research state and handof
 
 Assign the four role prompts with the common rules. Before execution verify real capabilities and permissions per actor. A may coordinate a single shared runner; it is not the owner of B's intellectual contribution. The critic can recompute permitted statistics but should not launch training, alter results or approve new resources. The coordinator verifies versions and recipient consumption without forwarding sensitive or unapproved data. No cross-role transfer is automatically allowed.
 
+## Personal agents and mixed execution
+
+See [Personal Agent–driven research](PERSONAL-AGENTS.md) / [中文混合执行指南](PERSONAL-AGENTS.zh-CN.md) for lightweight, standard and optional Gödel deployments, mode selection, resource-aware execution and host capability checks. No new Skill or runner is required.
+
 ## Scheduled adaptation
 
 For a practical bring-your-own-agent setup, task prompt, example cron cadence and manual acceptance procedure, see [scheduled-agent integration](SCHEDULING.md) / [中文定时接入指南](SCHEDULING.zh-CN.md).

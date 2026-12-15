@@ -1,5 +1,7 @@
 # 接入自己的 Agent：定时自主科研
 
+[混合执行与部署方案](PERSONAL-AGENTS.zh-CN.md)
+
 [English](SCHEDULING.md) · [部署指南](DEPLOYMENT.md) · [中文协议](PROTOCOL.zh-CN.md)
 
 Dual-RSI 是科研协议，不是调度器，也不是已经运行的 Agent 服务。优先复用你已有的 Agent 和执行环境。如果宿主仅支持交互式聊天，仍可按手动流程使用；阅读提示词本身不能让模型后台执行。不必为了使用本协议重新搭建编排平台。
@@ -20,6 +22,7 @@ Dual-RSI 是科研协议，不是调度器，也不是已经运行的 Agent 服�
 | Gauss（RSI-B） | [gauss.md](../prompts/zh/gauss.md) | 独立科学问题、算法设计及获准验证 |
 | Popper | [popper.md](../prompts/zh/popper.md) | 独立反证与获准只读复算，回避包含自身候选的独立裁决 |
 | Shannon | [shannon.md](../prompts/zh/shannon.md) | 核验证据版本、可读、送达与实际消费，不代启动科研 |
+| Gödel（可选） | [godel.md](../prompts/zh/godel.md) | 独立系统风险审查，不审批或裁决科学主张 |
 | 周度复盘（可选） | [weekly-review.md](../prompts/zh/weekly-review.md) | 汇总既有证据与科研收益，不新启训练 |
 
 ## 3. 在自己的 Agent 宿主建立定时任务
@@ -34,12 +37,13 @@ Dual-RSI 是科研协议，不是调度器，也不是已经运行的 Agent 服�
 | Popper | 每小时 15 分 | `15 * * * *` |
 | Gauss | 每小时 30 分 | `30 * * * *` |
 | Shannon | 每小时 45 分 | `45 * * * *` |
+| Gödel（可选） | 每小时 55 分 | `55 * * * *` |
 | 周度复盘 | 周日 10:00 | `0 10 * * 0` |
 
 为每项任务复制下面的启动提示词，填入实际角色文件及获准项目入口。若任务无法稳定读取引用文件，可粘贴实际公共规则和角色提示词，并记录版本；不要粘贴私有数据或密钥。
 
 ```text
-角色：[Euler / Gauss / Popper / Shannon / 周度复盘]
+角色：[Euler / Gauss / Popper / Shannon / Gödel (optional) / 周度复盘]
 私有项目根目录：[实际获准位置]
 公共规则：[可访问的 AGENTS.md 与中文协议版本]
 角色提示词：[可访问的角色提示词版本]

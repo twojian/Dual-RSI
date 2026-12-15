@@ -1,5 +1,7 @@
 # Bring your own agents: scheduled research
 
+[Mixed-mode deployment](PERSONAL-AGENTS.md)
+
 [简体中文](SCHEDULING.zh-CN.md) · [Deployment](DEPLOYMENT.md) · [Protocol](PROTOCOL.md)
 
 Dual-RSI is a protocol, not a scheduler or a running agent service. Use the agents and execution environment you already have. A host that supports only interactive chat can still run the manual workflow; it cannot execute unattended simply because it reads a prompt. Do not install another orchestration platform just to follow this guide.
@@ -20,6 +22,7 @@ Use a separate task/context per logical role as supported by your host. Differen
 | Gauss (RSI-B) | [gauss.md](../prompts/en/gauss.md) | Independent scientific problems, designs and authorized validation |
 | Popper | [popper.md](../prompts/en/popper.md) | Independent criticism and permitted read-only recomputation; recuse from own candidate comparisons |
 | Shannon | [shannon.md](../prompts/en/shannon.md) | Verify evidence version, access, receipt and actual consumption; no new research execution |
+| Gödel (optional) | [godel.md](../prompts/en/godel.md) | Independent system-risk review, not approval or scientific verdicts |
 | Weekly review (optional) | [weekly-review.md](../prompts/en/weekly-review.md) | Review existing evidence and research benefit; no new training |
 
 ## 3. Configure a task in your own scheduler
@@ -34,12 +37,13 @@ Example cadence, in a deliberately selected host timezone (local time here; conf
 | Popper | Hourly at :15 | `15 * * * *` |
 | Gauss | Hourly at :30 | `30 * * * *` |
 | Shannon | Hourly at :45 | `45 * * * *` |
+| Gödel (optional) | Hourly at :55 | `55 * * * *` |
 | Weekly review | Sunday 10:00 | `0 10 * * 0` |
 
 Use this starter prompt for each task, substituting the appropriate role file and approved workspace references. Paste the actual common and role rules into a task if it cannot reliably load the files; keep track of their version. Do not paste private data or secrets.
 
 ```text
-Role: [Euler / Gauss / Popper / Shannon / weekly review]
+Role: [Euler / Gauss / Popper / Shannon / Gödel (optional) / weekly review]
 Private project root: [actual authorized location]
 Common rules: [accessible AGENTS.md and PROTOCOL.md version]
 Role instructions: [accessible role prompt version]

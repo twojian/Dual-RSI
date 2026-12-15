@@ -27,3 +27,6 @@ A clean Git clone with `core.autocrlf=true` reproduced `hash mismatch: common.js
 ## Documentation and recovery-clock revision
 
 Native Windows with CPython 3.12.8: the offline demo and independent verification of generated and packaged reference outputs succeeded; all 15 regression tests passed, including byte equality. The English owner-selected WebP was converted losslessly from its decoded pixels to PNG (702 × 531); the approved Chinese PNG (1448 × 1086) was copied byte-for-byte. The README illustrations use repository-local PNGs. The clock is an optional recovery schedule, not a research round, dependency, or lock. No protocol, scientific example, verifier, or runtime guarantee was changed.
+
+## Personal Agent documentation preview
+Native Windows, CPython 3.12.8: a fresh offline demo and verification of both regenerated and packaged evidence passed; all 15 unit tests passed. The optional five-role layout is a scheduling example only. Static documentation and local render checks are separate from functional tests. No live multi-agent deployment, autonomy, isolation, model execution, or production scheduler is validated by the fixture. The preview does not change the reference program or verifier.
